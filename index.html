@@ -433,7 +433,7 @@
 <script>
 (function(){
   var FORM_URL='https://crm.tsi.com.do/api/v1/LeadCapture/form/6b098221d08b4d4f1';
-  var SITE_KEY='6Le7WDUuAAAAAM76sCCCA_MEmdJNTtykg3CLbK6u'; // clave pública de reCAPTCHA v3 (dominios: smartposapp.net)
+  var SITE_KEY='6LfdoDwuAAAAAPRkzBTc8mkkj2ytttTeKuX8N_9U'; // clave pública de reCAPTCHA v3 (compartida con SmartShift; dominios: smartposapp.net y smartshiftapp.net, con www)
   var captchaP;
   function loadCaptcha(){ return captchaP||(captchaP=new Promise(function(ok,fail){var s=document.createElement('script');s.src='https://www.google.com/recaptcha/api.js?render='+encodeURIComponent(SITE_KEY);s.onload=function(){grecaptcha.ready(ok)};s.onerror=function(){fail(new Error('captcha'))};document.head.appendChild(s);})); }
   function send(body){
